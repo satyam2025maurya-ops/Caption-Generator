@@ -1,0 +1,5 @@
+streamlit
+argostranslate
+langdetect==1.0.9
+click==8.1.7
+pysrt==1.1.2

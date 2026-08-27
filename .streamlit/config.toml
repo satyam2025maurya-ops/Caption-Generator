@@ -1,0 +1,16 @@
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = true
+
+# 🌐 Run the Web Application
+
+Start the Streamlit application:
+
+```bash
+streamlit run app.py
+```
+
+Then open the local URL:
+
+http://localhost:8501
